@@ -1,213 +1,138 @@
-# 👨‍💻 Mamadou Dara Sow
+<!-- BANNIERE -->
 
-### 🚀 Développeur Full Stack & Formateur
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Mamadou%20Dara%20Sow&fontSize=35&fontColor=ffffff&animation=fadeIn" />
+</p>
 
-Je crée des expériences web exceptionnelles avec les technologies modernes.
+<h1 align="center">🚀 Développeur Full Stack & Formateur</h1>
 
----
-
-## ⚡ Stack principale
-
-* ⚛️ React & TypeScript
-* 🅰️ Angular & Django
-* 🐘 Laravel & React
-
-👉 **Voir mes projets** | **Me contacter**
+<p align="center">
+  <b>Angular • Django • Laravel • React • TypeScript</b>
+</p>
 
 ---
 
-# 🧠 À Propos de Moi
+<!-- TYPING EFFECT -->
 
-Bonjour, je suis **Mamadou Dara Sow**
-
-Développeur full stack passionné, spécialisé dans la création d'applications web modernes, performantes et scalables.
-
-💡 J’ai également une forte expérience en **enseignement**, avec plusieurs étudiants formés en :
-
-* Java
-* C / C++
-* HTML / CSS
-* JavaScript
-* Angular
-* Django REST
-
-🎯 Toujours à la recherche de nouveaux défis pour progresser et rester à jour.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;Django+%7C+Angular+Expert;Tech+Trainer;Clean+Code+Lover&center=true&width=500&height=45">
+</p>
 
 ---
 
-# 🧰 Mes Compétences
+# 🧠 À propos de moi
+
+💡 Développeur passionné spécialisé dans les applications modernes, performantes et scalables.
+🎓 Formateur en développement web avec plusieurs technologies.
+🚀 J’aime transformer des idées complexes en solutions simples et puissantes.
+
+---
+
+# ⚡ Stack principale
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,angular,django,laravel,ts,js,python,php,postgres,mysql,docker" />
+</p>
+
+---
+
+# 🎠 Mes projets (carousel visuel)
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=darasow&repo=restaurant&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=darasow&repo=FlotteMoto&theme=radical" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=darasow&repo=gestion_scolaire_api&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=darasow&repo=GestionBibliotheque &theme=radical" />
+</p>
+
+<!-- Remplace repo1, repo2... par tes vrais projets -->
+
+---
+
+# 📊 Dashboard dynamique
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=darasow&show_icons=true&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=darasow&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=darasow&theme=react-dark" />
+</p>
+
+---
+
+# 🧠 Compétences
 
 ## 🎨 Frontend
 
-* React.js (+1 an)
-* Angular (+3 ans)
-* HTML5, CSS3, JavaScript (+5 ans)
-* TailwindCSS, Bootstrap (+4 ans)
-
-👉 Interfaces modernes & interactives 🚀
-
----
+* React.js
+* Angular
+* TypeScript
+* TailwindCSS
 
 ## ⚙️ Backend
 
-* Laravel (+3 ans)
-* Django & Django REST (+3 ans)
-* Node.js & Express (+1 an)
-* PHP, Python (+3 ans)
+* Django & Django REST
+* Laravel
+* Node.js
 
-👉 Systèmes robustes & scalables ⚡
+## 🗄️ Database
 
----
-
-## 🗄️ Bases de données
-
-* MySQL, PostgreSQL (+4 ans)
-* MongoDB (+3 ans)
-* SQLite (+2 ans)
-* Supabase (+2 ans)
-
-👉 Les données = cœur de l’application 💾
+* PostgreSQL
+* MySQL
+* MongoDB
 
 ---
 
-## ☁️ Cloud & DevOps
+# 📈 Stats avancées
 
-* GitHub Actions (CI/CD)
-* Docker
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=darasow&theme=radical"/>
+</p>
 
-👉 Déploiement & scalabilité
-
----
-
-## ✅ Qualité & Performance
-
-* ESLint / Prettier
-* Lighthouse CI
-* Tests : Jest, PHPUnit, Pytest
-
-👉 Code propre & fiable
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=darasow&theme=radical"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=darasow&theme=radical"/>
+</p>
 
 ---
 
-## 🔄 Méthodologies
+# 🏆 Achievements
 
-* Trello / Notion
-* Développement itératif
-* MVP
-* Continuous Delivery
-
----
-
-## 🤖 IA & Productivité
-
-* ChatGPT
-* GitHub Copilot
-* Gemini / DeepSeek / Perplexity
-
-👉 Booster la productivité 🚀
-
----
-
-# 💼 Mon Parcours
-
-### 🟢 Développeur Web (Actuel)
-
-**GKI – Guinée**
-
-* Développement frontend & backend
-* Maintenance d'applications
-
-### 🎓 Formateur Web
-
-**Université Barack Obama – Conakry**
-
-* Formation Angular & Django
-* Encadrement étudiants
-
-### 💻 Stagiaire Développeur
-
-**AltGras**
-
-* Système de gestion de flotte
-
-### 👨‍🏫 Enseignant Informatique
-
-* Algorithme, Java, C/C++, Web
-
----
-
-# 🚀 Mes Projets
-
-## 🚛 Gestion de Flotte
-
-Angular + Django REST + Tailwind
-👉 Application de transport
-
-## 🏭 SOFAMER
-
-Angular + Django + Bootstrap
-👉 Gestion de production
-
-## 🏗️ CIGO
-
-Laravel + Tailwind
-👉 Gestion de chantier
-
-## 🚚 KALSADORT
-
-Laravel
-👉 Gestion transport
-
-## 🛢️ AREKA
-
-Laravel
-👉 Vente & transport
-
-## 🍽️ Gestion Restaurant
-
-Django + Tailwind
-
-## 🎓 Gestion École
-
-React + Laravel
-
-## 🏢 GKI Interne
-
-Laravel
-
----
-
-# 📊 Dashboard
-
-* 📦 Projets : 10+
-* 👥 Clients : 5+
-* ⏳ Expérience : 4 ans
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=darasow&theme=radical&no-frame=true&row=1&column=6" />
+</p>
 
 ---
 
 # 📫 Contact
 
-* 📧 Email : [sow1998dara@gmail.com](mailto:sow1998dara@gmail.com)
-* 📱 Téléphone : +224 629 291 736
-* 📍 Localisation : Conakry, Guinée
-* 🌍 Langues : Français (courant), Anglais (scolaire)
+<p align="center">
+  <a href="mailto:sow1998dara@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-# ⚡ Citation
+# ⚡ Fun Fact
 
-> Développer, c’est résoudre des problèmes avec élégance.
-
----
-
-# 🔥 Stats GitHub
-
-![Stats](https://github-readme-stats.vercel.app/api?username=darasow\&show_icons=true\&theme=radical)
-
-![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=darasow\&layout=compact\&theme=radical)
-
-![Streak](https://streak-stats.demolab.com/?user=darasow\&theme=radical)
+<p align="center">
+  💻 "Coder, c’est transformer une idée en réalité."
+</p>
 
 ---
 
-© Mamadou Dara Sow
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer"/>
+</p>
