@@ -1,58 +1,213 @@
-# 👋 Salut, moi c’est Mamadou
+# 👨‍💻 Mamadou Dara Sow
 
-🚀 Développeur Fullstack | Django • Angular • Data • KPI
+### 🚀 Développeur Full Stack & Formateur
 
----
-
-## 📊 Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=darasow\&show_icons=true\&theme=radical\&hide_border=true)
+Je crée des expériences web exceptionnelles avec les technologies modernes.
 
 ---
 
-## 🧠 Langages
+## ⚡ Stack principale
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=darasow\&layout=compact\&theme=radical\&hide_border=true)
+* ⚛️ React & TypeScript
+* 🅰️ Angular & Django
+* 🐘 Laravel & React
 
----
-
-## 🔥 Activité
-
-![Streak](https://streak-stats.demolab.com/?user=darasow\&theme=radical\&hide_border=true)
+👉 **Voir mes projets** | **Me contacter**
 
 ---
 
-## 📈 Graph
+# 🧠 À Propos de Moi
 
-![Graph](https://github-readme-activity-graph.vercel.app/graph?username=darasow\&theme=react-dark)
+Bonjour, je suis **Mamadou Dara Sow**
 
----
+Développeur full stack passionné, spécialisé dans la création d'applications web modernes, performantes et scalables.
 
-## 🧰 Technologies
+💡 J’ai également une forte expérience en **enseignement**, avec plusieurs étudiants formés en :
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge\&logo=angular\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+* Java
+* C / C++
+* HTML / CSS
+* JavaScript
+* Angular
+* Django REST
 
----
-
-## 🚀 Projets
-
-* 📊 Dashboard KPI avancé
-* ⚙️ API performantes (Django REST)
-* 📦 Système de gestion de livraison
+🎯 Toujours à la recherche de nouveaux défis pour progresser et rester à jour.
 
 ---
 
-## 📫 Contact
+# 🧰 Mes Compétences
 
-* 📧 Email : [tonemail@gmail.com](mailto:tonemail@gmail.com)
-* 💼 LinkedIn : à ajouter
+## 🎨 Frontend
+
+* React.js (+1 an)
+* Angular (+3 ans)
+* HTML5, CSS3, JavaScript (+5 ans)
+* TailwindCSS, Bootstrap (+4 ans)
+
+👉 Interfaces modernes & interactives 🚀
 
 ---
 
-## ⚡ Fun fact
+## ⚙️ Backend
 
-> J’aime transformer des données complexes en dashboards puissants 📊🔥
+* Laravel (+3 ans)
+* Django & Django REST (+3 ans)
+* Node.js & Express (+1 an)
+* PHP, Python (+3 ans)
+
+👉 Systèmes robustes & scalables ⚡
+
+---
+
+## 🗄️ Bases de données
+
+* MySQL, PostgreSQL (+4 ans)
+* MongoDB (+3 ans)
+* SQLite (+2 ans)
+* Supabase (+2 ans)
+
+👉 Les données = cœur de l’application 💾
+
+---
+
+## ☁️ Cloud & DevOps
+
+* GitHub Actions (CI/CD)
+* Docker
+
+👉 Déploiement & scalabilité
+
+---
+
+## ✅ Qualité & Performance
+
+* ESLint / Prettier
+* Lighthouse CI
+* Tests : Jest, PHPUnit, Pytest
+
+👉 Code propre & fiable
+
+---
+
+## 🔄 Méthodologies
+
+* Trello / Notion
+* Développement itératif
+* MVP
+* Continuous Delivery
+
+---
+
+## 🤖 IA & Productivité
+
+* ChatGPT
+* GitHub Copilot
+* Gemini / DeepSeek / Perplexity
+
+👉 Booster la productivité 🚀
+
+---
+
+# 💼 Mon Parcours
+
+### 🟢 Développeur Web (Actuel)
+
+**GKI – Guinée**
+
+* Développement frontend & backend
+* Maintenance d'applications
+
+### 🎓 Formateur Web
+
+**Université Barack Obama – Conakry**
+
+* Formation Angular & Django
+* Encadrement étudiants
+
+### 💻 Stagiaire Développeur
+
+**AltGras**
+
+* Système de gestion de flotte
+
+### 👨‍🏫 Enseignant Informatique
+
+* Algorithme, Java, C/C++, Web
+
+---
+
+# 🚀 Mes Projets
+
+## 🚛 Gestion de Flotte
+
+Angular + Django REST + Tailwind
+👉 Application de transport
+
+## 🏭 SOFAMER
+
+Angular + Django + Bootstrap
+👉 Gestion de production
+
+## 🏗️ CIGO
+
+Laravel + Tailwind
+👉 Gestion de chantier
+
+## 🚚 KALSADORT
+
+Laravel
+👉 Gestion transport
+
+## 🛢️ AREKA
+
+Laravel
+👉 Vente & transport
+
+## 🍽️ Gestion Restaurant
+
+Django + Tailwind
+
+## 🎓 Gestion École
+
+React + Laravel
+
+## 🏢 GKI Interne
+
+Laravel
+
+---
+
+# 📊 Dashboard
+
+* 📦 Projets : 10+
+* 👥 Clients : 5+
+* ⏳ Expérience : 4 ans
+
+---
+
+# 📫 Contact
+
+* 📧 Email : [sow1998dara@gmail.com](mailto:sow1998dara@gmail.com)
+* 📱 Téléphone : +224 629 291 736
+* 📍 Localisation : Conakry, Guinée
+* 🌍 Langues : Français (courant), Anglais (scolaire)
+
+---
+
+# ⚡ Citation
+
+> Développer, c’est résoudre des problèmes avec élégance.
+
+---
+
+# 🔥 Stats GitHub
+
+![Stats](https://github-readme-stats.vercel.app/api?username=darasow\&show_icons=true\&theme=radical)
+
+![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=darasow\&layout=compact\&theme=radical)
+
+![Streak](https://streak-stats.demolab.com/?user=darasow\&theme=radical)
+
+---
+
+© Mamadou Dara Sow
